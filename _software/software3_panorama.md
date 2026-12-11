@@ -4,6 +4,8 @@ excerpt: "An R package to process Pan-Mod-seq data, a methodology that profiles 
 collection: software
 ---
 
+![PANORAMA logo](/images/software_figs/panorama_logo.png){: .align-right width="150px"}
+
 PANORAMA is an R package to analyze Pan-Mod-seq
 **([Garcia-Campos et al., 2025](https://www.cell.com/cell/abstract/S0092-8674(25)01082-7){:target="_blank"})**
 derived data, a methodology that permits inference of 16 distinct ribosomal RNA (rRNA)
@@ -17,7 +19,7 @@ PANORAMA is available at the Schwartz **[lab's github repository](https://github
 
 **PANORAMA** takes Pan-Mod-seq sequencing reads (FASTQ files) all the way to
 per-nucleotide RNA modification calls. Under the hood it relies on
-[**txtools**](/software/software2_txtools/) to convert alignments into
+[**txtools**](/software/software2_txtools/){:target="_blank"} to convert alignments into
 transcriptomic-oriented count tables.
 
 The main processing pipeline of PANORAMA consists of:
