@@ -27,3 +27,5 @@ The function of catalases A and T from the budding yeast Saccharomyces cerevisia
 	<script type="text/javascript" src="//cdn.plu.mx/widget-details.js"></script>
 	<a href="https://plu.mx/plum/a/?doi=10.1007%2Fs00284-020-02237-3" class="plumx-details plum-bigben-theme" data-site="plum" data-hide-when-empty="true">Tolerance to Oxidative Stress in Budding Yeast by Heterologous Expression of Catalases A and T from Debaryomyces hansenii</a>
 </dl>
+
+<span class="__dimensions_badge_embed__" data-doi="10.1007/s00284-020-02237-3"></span><script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>

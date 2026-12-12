@@ -32,3 +32,5 @@ Our findings define the determinants governing m6A evolution and diversity and c
 <dl>
 	<script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script><div class="altmetric-embed" data-badge-type="donut" data-altmetric-id="159566645"></div>
 </dl>
+
+<span class="__dimensions_badge_embed__" data-doi="10.1186/s13059-024-03182-1"></span><script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>

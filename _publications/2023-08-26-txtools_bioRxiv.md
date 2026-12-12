@@ -29,3 +29,5 @@ We present txtools, an R package that enables the processing, analysis, and visu
 	<a href="https://plu.mx/plum/a/?doi=10.1101%2F571679" class="plumx-details plum-bigben-theme" data-site="plum" data-hide-when-empty="true">Deciphering the ‘m6A code’ via quantitative profiling of m6A at single-nucleotide resolution</a>
 </dl>
 -->
+
+<span class="__dimensions_badge_embed__" data-doi="10.1101/2023.08.24.554738"></span><script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>

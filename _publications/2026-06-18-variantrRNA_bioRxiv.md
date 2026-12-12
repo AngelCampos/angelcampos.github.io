@@ -22,4 +22,11 @@ Ribosome composition can vary through differences in associated proteins, post-t
 	<div data-badge-details="right" data-badge-type="medium-donut" data-doi="https://doi.org/10.64898/2026.06.17.732804" class="altmetric-embed"></div>
 </dl>
 
+<!---
+<dl>
+	<script type="text/javascript" src="//cdn.plu.mx/widget-details.js"></script>
+	<a href="https://plu.mx/plum/a/?doi=10.64898/2026.06.17.732804" class="plumx-details" data-site="plum" data-hide-when-empty="true">A variant rRNA serves as a translational repressor in Plasmodium falciparum</a>
+</dl>
+-->
+
 <span class="__dimensions_badge_embed__" data-doi="10.64898/2026.06.17.732804"></span><script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
